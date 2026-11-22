@@ -14,8 +14,6 @@
 /test-results/
 
 # Local environment files and secrets
-.env
-.env.*
 !.env.example
 
 # Logs
@@ -26,9 +24,9 @@ pnpm-debug.log*
 # OS / editor
 .DS_Store
 Thumbs.db
-.vscode/*
 !.vscode/extensions.json
 
 # TypeScript
 *.tsbuildinfo
 next-env.d.ts
+config.bat
